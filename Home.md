@@ -1,14 +1,12 @@
-## 💫 ByteBlaze
-Welcome to the ByteBlaze wiki!
+## 💫 Cylane
+Welcome to the Cylane wiki!
 
 ## ❓ About
-ByteBlaze is a versatile and powerful music bot for Discord that brings rhythm and melody to your server. 
-This is a big upgrade of Cylane with Typescript rewrite for reduce random error on production.
+A rich features discord lavalink bot using shokaku/kazagumo and based in NanoSpace framework
 This wiki will explain all websocket apis and how to setup bot correctly
 
 ## 📑 Features
 
-- [x] Full typescript for avoid error in production
 - [x] Music System
 - [x] Multi Language
 - [x] Playlist Network
@@ -19,7 +17,6 @@ This wiki will explain all websocket apis and how to setup bot correctly
 - [x] Easy to use
 - [x] Autocomplete (Play command)
 - [x] Auto restore lavalink (Get from [lavalink.darrennathanael.com](https://lavalink.darrennathanael.com/NoSSL/lavalink-without-ssl/) sources)
-- [x] ESM support
 - [x] Websocket support for dashboard
 - [x] Alive server
 
